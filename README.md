@@ -14,5 +14,5 @@ enterprise integration, cloud platforms and open source.
 ## Links
 
 - [GitHub](https://github.com/jrhuerga)
-- [LinkedIn](https://www.linkedin.com/)
+- [LinkedIn](https://www.linkedin.com/in/jrhuerga/)
 
